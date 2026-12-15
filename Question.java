@@ -6,7 +6,6 @@ package question;
 // Constraints:
 // 0 <= s.length <= 3 * 104
 // s[i] is '(', or ')'.
-// Paste the link to your public GitHub repository. Please ensure the repository is public so that our team can access it.
 
 import java.util.*;
 
